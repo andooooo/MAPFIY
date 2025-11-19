@@ -1,0 +1,5 @@
+{
+  "name": "Theme Park Mapify",
+  "description": "Convert maps into retro 'Theme Park' style isometric worlds and edit them with AI text prompts.",
+  "requestFramePermissions": []
+}
